@@ -29,7 +29,7 @@ export const DEFAULT_LINKEDIN = {
   includeHashtags: true,
   hashtagCount: 3,
   includeLink: true,
-  cta: 'Follow Build Fast with AI for daily AI updates.',
+  cta: 'Follow for daily AI updates.',
   customInstructions: '',
 };
 

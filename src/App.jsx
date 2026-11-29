@@ -12,10 +12,10 @@ import { generatePosts, getHealth, runResearch } from './api.js';
 const freshAgent = () => ({ status: 'idle', posts: [], logs: [], error: '', ms: 0 });
 
 export default function App() {
-  const [model, setModel] = usePersistentState('bfai.model', DEFAULT_MODEL);
-  const [research, setResearch] = usePersistentState('bfai.research', DEFAULT_RESEARCH);
-  const [linkedin, setLinkedin] = usePersistentState('bfai.linkedin', DEFAULT_LINKEDIN);
-  const [twitter, setTwitter] = usePersistentState('bfai.twitter', DEFAULT_TWITTER);
+  const [model, setModel] = usePersistentState('contentAgents.model', DEFAULT_MODEL);
+  const [research, setResearch] = usePersistentState('contentAgents.research', DEFAULT_RESEARCH);
+  const [linkedin, setLinkedin] = usePersistentState('contentAgents.linkedin', DEFAULT_LINKEDIN);
+  const [twitter, setTwitter] = usePersistentState('contentAgents.twitter', DEFAULT_TWITTER);
 
   const [health, setHealth] = useState(null);
   const [step, setStep] = useState(0);

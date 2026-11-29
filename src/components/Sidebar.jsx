@@ -10,8 +10,8 @@ export default function Sidebar({ model, setModel, health }) {
       <div className="brand">
         <div className="brand-mark">⚡</div>
         <div>
-          <div className="brand-name">Build Fast with AI</div>
-          <div className="brand-sub">Content Agents</div>
+          <div className="brand-name">AI Content Agents</div>
+          <div className="brand-sub">Research → LinkedIn &amp; X</div>
         </div>
       </div>
 

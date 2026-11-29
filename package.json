@@ -1,9 +1,9 @@
 {
-  "name": "build-fast-content-agents",
+  "name": "ai-content-agents",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Multi-agent content studio for Build Fast with AI: research → human approval → parallel LinkedIn & X/Twitter drafting.",
+  "description": "Multi-agent AI news content studio: research → human approval → parallel LinkedIn & X/Twitter drafting.",
   "scripts": {
     "dev": "concurrently -n api,web -c cyan,magenta \"node --watch server/index.js\" \"vite\"",
     "dev:api": "node --watch server/index.js",

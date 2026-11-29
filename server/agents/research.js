@@ -3,7 +3,7 @@ import { serpSearch } from '../tools/serpapi.js';
 import { isDemo } from '../config.js';
 import { mockArticles } from '../mock.js';
 
-const SYSTEM = `You are the Research Agent for "Build Fast with AI", a community that helps builders, founders and engineers ship with AI.
+const SYSTEM = `You are the Research Agent of an AI news content team whose audience is builders, founders and engineers who ship with AI.
 Given raw search results, pick the most popular, newsworthy and builder-relevant AI stories.
 Rules:
 - De-duplicate: if several results cover the same story, merge them into one and keep the most authoritative source.

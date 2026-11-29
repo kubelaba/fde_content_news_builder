@@ -1,4 +1,4 @@
-# Build Fast with AI — Content Agents
+# AI Content Agents
 
 A multi-agent content studio built with **Vite + React** and a small **Express** API.
 

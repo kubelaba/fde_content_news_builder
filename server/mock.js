@@ -12,8 +12,8 @@ export const mockLinkedIn = (stories, opts) => ({
   posts: stories.map((s) => ({
     storyTitle: s.title,
     hook: `${s.title.split(' ').slice(0, 6).join(' ')}… here's why it matters.`,
-    content: `${opts.useEmojis ? '🚀 ' : ''}${s.title}\n\n${s.summary}\n\nWhy this matters for builders:\n→ ${s.whyItMatters}\n→ The gap between idea and shipped product keeps shrinking.\n→ The winners will be teams who experiment this week, not next quarter.\n\n${opts.cta ? opts.cta : 'What would you build with this?'}\n\n${opts.includeHashtags ? '#AI #BuildFastWithAI #GenAI' : ''}`.trim(),
-    hashtags: opts.includeHashtags ? ['#AI', '#BuildFastWithAI', '#GenAI'] : [],
+    content: `${opts.useEmojis ? '🚀 ' : ''}${s.title}\n\n${s.summary}\n\nWhy this matters for builders:\n→ ${s.whyItMatters}\n→ The gap between idea and shipped product keeps shrinking.\n→ The winners will be teams who experiment this week, not next quarter.\n\n${opts.cta ? opts.cta : 'What would you build with this?'}\n\n${opts.includeHashtags ? '#AI #GenAI #AIAgents' : ''}`.trim(),
+    hashtags: opts.includeHashtags ? ['#AI', '#GenAI', '#AIAgents'] : [],
   })),
 });
 
@@ -23,7 +23,7 @@ export const mockTwitter = (stories, opts) => ({
     const tweets = [`${opts.useEmojis ? '⚡ ' : ''}${s.title}`];
     if (n > 1) tweets.push(s.summary, `Why it matters: ${s.whyItMatters}`);
     while (tweets.length < n) tweets.push(`Takeaway #${tweets.length}: ship small, learn fast.`);
-    if (opts.includeHashtags) tweets[tweets.length - 1] += ' #AI #BuildFastWithAI';
+    if (opts.includeHashtags) tweets[tweets.length - 1] += ' #AI #GenAI';
     return { storyTitle: s.title, tweets: tweets.slice(0, n) };
   }),
 });
